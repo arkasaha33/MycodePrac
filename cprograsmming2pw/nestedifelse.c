@@ -1,0 +1,1 @@
+ //take positive inte ger input 
